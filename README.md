@@ -67,7 +67,15 @@
 | **[News Portal (GNN News)]** | Role-based digital news platform with separate reader and reporter workflows, editorial approval queues, and dark/light theme support. | `Django`, `React`, `Tailwind CSS` |
 | **[Mini Host Browser]** | Static web hosting utility allowing students to upload HTML, CSS, and JS bundles to generate instant live URLs. | `Python`, `Django` |
 | **[Resume Builder]** | Full-stack web app for generating clean, structured developer resumes with live preview and database persistence. | `React`, `Node.js`, `Express`, `MongoDB` |
-| **[Social Media App]** | Full-stack web app cross-platform for user with backend & database supabase, cloudinary. | `Python`, `Django`, `Supabase`, `Cloudinary` |
+| **[Social Media App]** | Full-stack web app cross-platform for user with backend & database supabase, cloudinary. | `Python`, `Django`, `Tailwind CSS`, `Supabase`, `Cloudinary` |
+
+---
+
+### 📊 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gunrajkumar015-oss&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 
 ---
 
@@ -82,9 +90,6 @@
   <img src="https://streak-stats.demolab.com/?user=gunrajkumar015-oss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gunrajkumar015-oss&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-graph.vercel.app/graph?username=gunrajkumar015-oss&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
