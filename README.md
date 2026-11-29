@@ -72,9 +72,9 @@
 | **Resume Builder** | Full-stack web app for generating clean, structured developer resumes with live preview and database persistence. | `React`, `Node.js`, `Express`, `MongoDB` |
 
 ---
-<!--
-### 📊 GitHub Stats
 
+### 📊 GitHub Stats
+<!--
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
