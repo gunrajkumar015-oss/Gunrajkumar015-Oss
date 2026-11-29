@@ -2,13 +2,12 @@
 <h3 align="center">Full-Stack Web & Mobile Developer | Computer Science & Data Analytics</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/gunraj-kumar-b3a8602b3" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://youtube.com/@YOUR-CHANNEL" target="_blank">
+  <a href="https://youtube.com/@mgrtech17" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  
+  </a>  
   <a href="mailto:gunrajkumar015@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -63,11 +62,12 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **Sphere (YouthSphere)** | A cross-platform youth & campus community app with gated institute hubs, anonymous confessions, polls, study-buddy matchmaking, and a personal productivity suite. | `Django`, `Flutter`, `Riverpod`, `Tailwind CSS`, `Firebase` |
-| **HealthAssist** | Full-stack healthcare management platform featuring doctor search, appointment booking, staff/doctor dashboards, prescription management, and PDF exports. | `Django`, `Bootstrap`, `PostgreSQL`, `Resend API` |
-| **News Portal (GNN News)** | Role-based digital news platform with separate reader and reporter workflows, editorial approval queues, and dark/light theme support. | `Django`, `React`, `Tailwind CSS` |
-| **Mini Host Browser** | Static web hosting utility allowing students to upload HTML, CSS, and JS bundles to generate instant live URLs. | `Python`, `Django` |
-| **Resume Builder** | Full-stack web app for generating clean, structured developer resumes with live preview and database persistence. | `React`, `Node.js`, `Express`, `MongoDB` |
+| **[Sphere (YouthSphere)]** | A cross-platform youth & campus community app with gated institute hubs, anonymous confessions, polls, study-buddy matchmaking, and a personal productivity suite. | `Dart`, `Flutter`, `Riverpod`, `Firebase` |
+| **[HealthAssist]** | Full-stack healthcare management platform featuring doctor search, appointment booking, staff/doctor dashboards, prescription management, and PDF exports. | `Django`, `Bootstrap`, `PostgreSQL`, `Resend API` |
+| **[News Portal (GNN News)]** | Role-based digital news platform with separate reader and reporter workflows, editorial approval queues, and dark/light theme support. | `Django`, `React`, `Tailwind CSS` |
+| **[Mini Host Browser]** | Static web hosting utility allowing students to upload HTML, CSS, and JS bundles to generate instant live URLs. | `Python`, `Django` |
+| **[Resume Builder]** | Full-stack web app for generating clean, structured developer resumes with live preview and database persistence. | `React`, `Node.js`, `Express`, `MongoDB` |
+| **[Social Media App]** | Full-stack web app cross-platform for user with backend & database supabase, cloudinary. | `Python`, `Django`, `Supabase`, `Cloudinary` |
 
 ---
 
@@ -80,5 +80,13 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=gunrajkumar015-oss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gunrajkumar015-oss&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-graph.vercel.app/graph?username=gunrajkumar015-oss&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
