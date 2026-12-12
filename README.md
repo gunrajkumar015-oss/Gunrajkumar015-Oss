@@ -153,7 +153,7 @@ A personal developer portfolio showcasing projects, technical skills, and profes
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=gunrajkumar015-oss&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gunrajkumar015-oss&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
