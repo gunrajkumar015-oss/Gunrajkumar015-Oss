@@ -138,7 +138,11 @@ A personal developer portfolio showcasing projects, technical skills, and profes
 ## GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gunrajkumar015-oss&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+  <img
+    src="https://trophy.ryglcloud.net/?username=gunrajkumar015-oss&theme=onedark&no-frame=true&no-bg=true&margin-w=10&margin-h=8&column=6&rank=-%3F"
+    width="100%"
+    alt="Gunraj Kumar's GitHub Trophies"
+  />
 </p>
 
 ## GitHub Analytics
