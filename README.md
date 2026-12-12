@@ -157,8 +157,7 @@ A personal developer portfolio showcasing projects, technical skills, and profes
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gunrajkumar015-oss&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-    <img src="https://github-readme-graph.vercel.app/graph?username=gunrajkumar015-oss&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-graph.vercel.app/graph?username=gunrajkumar015-oss&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
