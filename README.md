@@ -78,53 +78,6 @@ I am a computer science and data analytics student focused on turning ideas into
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-## Featured Projects
-
-### [YouthSphere](https://github.com/gunrajkumar015-oss/YouthSphare)
-
-A cross-platform campus and youth community application designed to connect students through institute-specific communities, anonymous confessions, polls, study-buddy matching, and productivity tools.
-
-**Tech:** Flutter • Dart • Riverpod • Firebase
-
-### [Sphere Social Network](https://github.com/gunrajkumar015-oss/Sphere_Social_Network-)
-
-A social platform for students to publish posts, discover users, search profiles, and build digital communities.
-
-**Tech:** Python • Django • Supabase • Tailwind CSS • Cloudinary
-
-### [HealthAssist](https://github.com/gunrajkumar015-oss/healthcare_poject)
-
-A full-stack healthcare management platform with doctor discovery, appointment workflows, role-based dashboards, prescription management, and document export features.
-
-**Tech:** Django • Bootstrap • PostgreSQL • Resend API
-
-### [MiniHost](https://github.com/gunrajkumar015-oss/Minihost)
-
-A static website hosting utility that lets users upload HTML, CSS, and JavaScript bundles and generate instant shareable URLs.
-
-**Tech:** Python • Django
-
-### [AI Resume Builder](https://github.com/gunrajkumar015-oss/ai_resume)
-
-A resume-building application with structured resume generation and AI-assisted content improvements.
-
-**Tech:** Python • Django • AI/LLM Integration
-
-### [Marine Debris Detection](https://github.com/gunrajkumar015-oss/SIH_Project_Manthan)
-
-An AI-powered system for detecting underwater marine debris and anomalies in side-scan sonar imagery.
-
-**Tech:** Python • AI/ML • Computer Vision
-
-### [Portfolio](https://github.com/gunrajkumar015-oss/Portfolio-)
-
-A personal developer portfolio showcasing projects, technical skills, and professional work.
-
-**Tech:** HTML • CSS • JavaScript
-
----
 
 ## Featured Projects
 
