@@ -126,6 +126,140 @@ A personal developer portfolio showcasing projects, technical skills, and profes
 
 ---
 
+## Featured Projects
+
+### [YouthSphere](https://github.com/gunrajkumar015-oss/YouthSphare)
+
+A Django-based community platform for students and young people that combines social interaction, mentorship, study networking, and career opportunities.
+
+**Key Features**
+- Community posts, likes, comments, and anonymous confessions
+- Study-buddy profiles, match requests, and matched connections
+- Interactive polls and shared learning resources
+- Mentorship and senior guidance
+- Community hubs, notices, internships, and career opportunities
+- Real-time messaging and responsive HTMX interactions
+- User profiles and account management
+
+**Tech Stack:** Python • Django • SQLite • HTML • CSS • JavaScript • HTMX • Tailwind CSS • Pillow
+
+---
+
+### [Sphere Social Network](https://github.com/gunrajkumar015-oss/Sphere_Social_Network-)
+
+A modern social platform for students to publish content, discover people, search profiles, and build digital communities.
+
+**Key Features**
+- Student profile discovery
+- Social feeds and post publishing
+- User and profile search
+- Community-focused interface
+- Responsive React components
+- GitHub Pages deployment support
+
+**Tech Stack:** React • Vite • JavaScript • HTML • CSS • Vite HMR • Oxlint
+
+---
+
+### [HealthAssist](https://github.com/gunrajkumar015-oss/healthcare_poject)
+
+A full-stack healthcare management platform that helps patients discover doctors, manage appointments, maintain health records, and view basic symptom guidance.
+
+**Key Features**
+- User registration and Django authentication
+- Doctor directory with specialty and name search
+- Appointment booking and status tracking
+- Patient profiles with age, blood group, allergies, and emergency contacts
+- Medical report generation
+- Prescription management and optional email notifications
+- Keyword-based symptom checker
+- Staff-only administrative dashboard
+- Django administration integration
+- Responsive Bootstrap interface
+
+**Tech Stack:** Python • Django • SQLite • HTML • CSS • JavaScript • Bootstrap • SMTP
+
+---
+
+### [Minihost](https://github.com/gunrajkumar015-oss/Minihost)
+
+A lightweight static website hosting and portfolio management platform built with Django.
+
+**Key Features**
+- Upload HTML, CSS, and JavaScript website files
+- Personal project dashboard
+- Guest portfolio support
+- Search hosted projects by site name
+- Account registration, login, logout, and password management
+- Support ticket submission
+- Admin management for users, websites, and tickets
+- SQLite database storage
+- Hosted project deletion and organization
+
+**Tech Stack:** Python • Django • SQLite • HTML • CSS • JavaScript
+
+---
+
+### [AI Resume Builder](https://github.com/gunrajkumar015-oss/ai_resume)
+
+A full-stack resume builder for creating, editing, previewing, and publishing professional resumes with AI-assisted content tools.
+
+**Key Features**
+- JWT-based registration and login
+- Resume creation, editing, previewing, deletion, and publishing
+- Personal information, experience, projects, education, and skills sections
+- Professional summary and experience enhancement
+- Structured resume extraction from pasted resume text
+- Multiple resume templates and accent-color customization
+- Public resume previews
+- Profile photo upload support
+- Protected Express API routes
+- Redux-based frontend state management
+
+**Tech Stack:** React • Vite • Redux Toolkit • Tailwind CSS • Node.js • Express • MongoDB • Mongoose • JWT • bcrypt • Multer • REST APIs
+
+---
+
+### [Marine Debris Detection](https://github.com/gunrajkumar015-oss/SIH_Project_Manthan)
+
+An AI-powered Smart India Hackathon project for detecting underwater marine debris and anomalies in side-scan sonar imagery.
+
+**Problem Statement:** 26057  
+**Organization:** Ministry of Earth Sciences — National Institute of Ocean Technology  
+**Category:** Software / Disaster Management
+
+**Key Features**
+- Sonar survey upload and location tracking
+- OpenCV image preprocessing and denoising
+- CLAHE-based local contrast enhancement
+- Configurable object detection with Ultralytics-compatible models
+- Detection bounding boxes and confidence scores
+- Confirmed, false-positive, and unreviewed states
+- Human-in-the-loop detection verification
+- CSV export for detections and survey data
+- Survey dashboard and statistics
+- Django administration
+- Tailwind CSS interface
+
+**Tech Stack:** Python • Django • OpenCV • NumPy • Pillow • Ultralytics/YOLO • SQLite • Tailwind CSS • CSV Export
+
+---
+
+### [Personal Portfolio](https://github.com/gunrajkumar015-oss/Portfolio-)
+
+A responsive personal developer portfolio for presenting projects, technical skills, and professional information.
+
+**Key Features**
+- Responsive project showcase
+- Professional profile and skills presentation
+- Project and contact sections
+- GitHub Pages hosting
+- Lightweight static implementation
+
+**Tech Stack:** HTML • CSS • JavaScript
+
+**Live Portfolio:** https://gunrajkumar015-oss.github.io/Portfolio-/
+
 ## What I Bring
 
 - End-to-end ownership of ideas from requirements and database design to implementation and deployment.
