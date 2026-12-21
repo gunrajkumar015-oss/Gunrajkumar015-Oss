@@ -213,25 +213,6 @@ A responsive personal developer portfolio for presenting projects, technical ski
 
 **Live Portfolio:** https://gunrajkumar015-oss.github.io/Portfolio-/
 
-
-### [Personal Portfolio](https://github.com/gunrajkumar015-oss/Portfolio-)
-
-A responsive personal developer portfolio for presenting projects, skills, and professional information.
-
-**Repository:** [Portfolio-](https://github.com/gunrajkumar015-oss/Portfolio-)  
-**Visibility:** Public • **Language:** HTML • **Stars:** 1 • **Forks:** 0
-
-**Key Features**
-- Responsive project showcase
-- Professional profile and skills
-- Projects and contact sections
-- Lightweight static implementation
-- GitHub Pages deployment
-
-**Tech Stack:** HTML • CSS • JavaScript
-
-**Live Website:** https://gunrajkumar015-oss.github.io/Portfolio-/
-
 ---
 
 ### [Offline Pulse](https://github.com/gunrajkumar015-oss/offline_pulse)
