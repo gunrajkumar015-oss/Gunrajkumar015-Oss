@@ -213,6 +213,286 @@ A responsive personal developer portfolio for presenting projects, technical ski
 
 **Live Portfolio:** https://gunrajkumar015-oss.github.io/Portfolio-/
 
+Below is the complete copyable Markdown for your Featured Projects section.
+
+```markdown
+## Featured Projects
+
+### [YouthSphere](https://github.com/gunrajkumar015-oss/YouthSphare)
+
+A Django community platform for students that combines social interaction, mentorship, study networking, confessions, polls, resources, and career opportunities.
+
+**Repository:** [YouthSphare](https://github.com/gunrajkumar015-oss/YouthSphare)  
+**Visibility:** Public • **Language:** HTML • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Community posts, likes, comments, and anonymous confessions
+- Study-buddy profiles and matchmaking
+- Polls and shared learning resources
+- Mentorship and senior guidance
+- Community hubs and notices
+- Internships and career opportunities
+- Real-time messaging
+- Responsive HTMX and Tailwind CSS interface
+
+**Tech Stack:** Python • Django • SQLite • HTML • CSS • JavaScript • HTMX • Tailwind CSS • Pillow
+
+**How to Run**
+```bash
+git clone https://github.com/gunrajkumar015-oss/YouthSphare.git
+cd YouthSphare
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+npm install
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
+npm run dev
+```
+
+---
+
+### [Sphere Social Network](https://github.com/gunrajkumar015-oss/Sphere_Social_Network-)
+
+A modern social platform for students to publish content, discover people, search profiles, and build digital communities.
+
+**Repository:** [Sphere_Social_Network-](https://github.com/gunrajkumar015-oss/Sphere_Social_Network-)  
+**Visibility:** Public • **Language:** JavaScript • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Student profile discovery
+- Social feeds and post publishing
+- User and profile search
+- Community-focused interface
+- Responsive React components
+- GitHub Pages deployment support
+
+**Tech Stack:** React • Vite • JavaScript • HTML • CSS • Oxlint • Vite HMR
+
+---
+
+### [HealthAssist](https://github.com/gunrajkumar015-oss/healthcare_poject)
+
+A full-stack healthcare management platform for doctors, patients, appointments, medical records, prescriptions, and symptom guidance.
+
+**Repository:** [healthcare_poject](https://github.com/gunrajkumar015-oss/healthcare_poject)  
+**Visibility:** Public • **Language:** HTML • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- User registration and Django authentication
+- Doctor search by name or specialty
+- Appointment booking and status tracking
+- Patient profiles and emergency information
+- Medical report generation
+- Prescription management
+- Optional SMTP email notifications
+- Keyword-based symptom assistant
+- Staff-only dashboard
+- Django administration
+
+**Tech Stack:** Python • Django • SQLite • HTML • CSS • JavaScript • Bootstrap • SMTP
+
+---
+
+### [Minihost](https://github.com/gunrajkumar015-oss/Minihost)
+
+A lightweight Django platform for uploading, viewing, searching, and managing static websites.
+
+**Repository:** [Minihost](https://github.com/gunrajkumar015-oss/Minihost)  
+**Visibility:** Public • **Language:** HTML • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Upload HTML, CSS, and JavaScript files
+- Personal project dashboard
+- Guest portfolio support
+- Search hosted projects
+- Registration, login, logout, and password management
+- Support ticket submission
+- Admin management
+- Hosted project deletion
+- SQLite database storage
+
+**Tech Stack:** Python • Django • SQLite • HTML • CSS • JavaScript
+
+**License:** Not specified
+
+---
+
+### [AI Resume Builder](https://github.com/gunrajkumar015-oss/ai_resume)
+
+A full-stack resume builder for creating, editing, previewing, publishing, and sharing professional resumes.
+
+**Repository:** [ai_resume](https://github.com/gunrajkumar015-oss/ai_resume)  
+**Visibility:** Public • **Language:** JavaScript • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- JWT registration and login
+- Resume creation and editing
+- Personal information, experience, projects, education, and skills
+- AI-assisted professional summaries and job descriptions
+- Structured resume extraction
+- Multiple templates and accent colors
+- Public resume previews
+- Profile photo upload support
+- Protected Express API routes
+- Redux-based frontend state management
+
+**Tech Stack:** React • Vite • Redux Toolkit • Tailwind CSS • Node.js • Express • MongoDB • Mongoose • JWT • bcrypt • Multer • REST APIs
+
+**Status:** AI and ImageKit integrations are prepared but require configuration.
+
+**License:** Not specified
+
+---
+
+### [Marine Debris Detection](https://github.com/gunrajkumar015-oss/SIH_Project_Manthan)
+
+An AI-powered Smart India Hackathon project for detecting marine debris and anomalies in side-scan sonar imagery.
+
+**Repository:** [SIH_Project_Manthan](https://github.com/gunrajkumar015-oss/SIH_Project_Manthan)  
+**Visibility:** Public • **Language:** Python • **Stars:** 1 • **Forks:** 0
+
+**Problem Statement:** 26057  
+**Organization:** Ministry of Earth Sciences — National Institute of Ocean Technology  
+**Category:** Software / Disaster Management
+
+**Key Features**
+- Sonar survey upload and location tracking
+- OpenCV image preprocessing and denoising
+- CLAHE local contrast enhancement
+- Configurable Ultralytics-compatible detector
+- Detection bounding boxes and confidence scores
+- Confirmed, false-positive, and unreviewed states
+- Human-in-the-loop verification
+- CSV export
+- Survey dashboard and statistics
+- Django administration
+
+**Tech Stack:** Python • Django • OpenCV • NumPy • Pillow • Ultralytics/YOLO • SQLite • Tailwind CSS
+
+**Current Limitation:** Trained model weights are not included or automatically connected.
+
+---
+
+### [Personal Portfolio](https://github.com/gunrajkumar015-oss/Portfolio-)
+
+A responsive personal developer portfolio for presenting projects, skills, and professional information.
+
+**Repository:** [Portfolio-](https://github.com/gunrajkumar015-oss/Portfolio-)  
+**Visibility:** Public • **Language:** HTML • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Responsive project showcase
+- Professional profile and skills
+- Projects and contact sections
+- Lightweight static implementation
+- GitHub Pages deployment
+
+**Tech Stack:** HTML • CSS • JavaScript
+
+**Live Website:** https://gunrajkumar015-oss.github.io/Portfolio-/
+
+---
+
+### [Offline Pulse](https://github.com/gunrajkumar015-oss/offline_pulse)
+
+A privacy-focused cross-platform personal organization app with todos, alarms, calendar events, birthdays, notes, and local backups.
+
+**Repository:** [offline_pulse](https://github.com/gunrajkumar015-oss/offline_pulse)  
+**Visibility:** Public • **Language:** HTML • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Todo, subtask, priority, category, and repeat management
+- Calendar events and birthday tracking
+- Searchable local notes
+- Local notifications and exact alarms
+- Full-screen alarm screen and snooze actions
+- Notification sounds
+- Dark mode
+- JSON backup export and import
+- Android, iOS, web, Windows, macOS, and Linux support
+- No account or backend required
+
+**Tech Stack:** Flutter • Dart • Riverpod • Hive CE • flutter_local_notifications • timezone • table_calendar • intl • file_picker • Material 3
+
+**License:** Not specified
+
+---
+
+### [Channel Website](https://github.com/gunrajkumar015-oss/channel-website)
+
+A full-stack media channel platform with reader and writer roles for publishing and discovering videos, articles, images, and comments.
+
+**Repository:** [channel-website](https://github.com/gunrajkumar015-oss/channel-website)  
+**Visibility:** Public • **Language:** Python • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Reader and writer roles
+- Channel creation and subscriptions
+- Follow system
+- Video, article, and image management
+- Threaded comments
+- Likes and dislikes
+- Trending content
+- Search and recommendations
+- Notifications
+- Admin moderation
+- Docker support
+
+**Tech Stack:** Django • Django REST Framework • PostgreSQL/SQLite • Celery • Pillow • Bootstrap • Docker • Redis • Nginx
+
+**Live Website:** https://gunrajkumar015-oss.github.io/channel-website/
+
+**License:** MIT
+
+---
+
+### [Social Media App](https://github.com/gunrajkumar015-oss/Social_media_app)
+
+A private full-stack social network with Django authentication, profiles, posts, follows, notifications, and private messaging.
+
+**Repository:** [Social_media_app](https://github.com/gunrajkumar015-oss/Social_media_app)  
+**Visibility:** Private • **Language:** HTML • **Stars:** 1 • **Forks:** 0
+
+**Key Features**
+- Registration and login
+- Password reset
+- Editable profiles and public profile pages
+- Posts, likes, comments, and feeds
+- Follow and unfollow relationships
+- Notifications and unread counts
+- Private direct-message conversations
+- Tailwind CSS interface
+- Django administration
+
+**Tech Stack:** Python • Django • Django Templates • Tailwind CSS • PostgreSQL/Supabase • Pillow • Resend • WhiteNoise • Gunicorn
+
+**License:** Not specified
+
+---
+
+### [Your Room](https://github.com/gunrajkumar015-oss/your_room)
+
+An early-stage cross-platform Flutter application currently under active development.
+
+**Repository:** [your_room](https://github.com/gunrajkumar015-oss/your_room)  
+**Visibility:** Public • **Language:** C++ • **Stars:** 1 • **Forks:** 0
+
+**Tech Stack:** Flutter • Dart • C++
+
+---
+
+### [Data Science](https://github.com/gunrajkumar015-oss/Data_Science)
+
+A repository for data science coursework, notebooks, datasets, analysis, and Python experiments.
+
+**Repository:** [Data_Science](https://github.com/gunrajkumar015-oss/Data_Science)  
+**Visibility:** Public • **Language:** Not specified • **Stars:** 1 • **Forks:** 0
+
+**Tech Stack:** Python • NumPy • Pandas • Scikit-learn • Jupyter/Notebooks
+```
+
 ## What I Bring
 
 - End-to-end ownership of ideas from requirements and database design to implementation and deployment.
